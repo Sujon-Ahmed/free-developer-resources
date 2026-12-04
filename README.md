@@ -57,6 +57,7 @@
 | [LangGraph](https://langchain-ai.github.io/langgraph/)     | Agent workflows and orchestration         | Open source                   |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | Connect AI applications to external tools | Open standard                 |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/)  | YouTube transcripts for LLM workflows     | Free daily use / paid credits |
+| [Free LLM API Hub](https://freellmapihub.com/)             | Free-tier and trial-credit LLM APIs       | Free; open dataset (MIT)      |
 
 <a id="developer-productivity"></a>
 
