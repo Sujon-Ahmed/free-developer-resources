@@ -328,6 +328,7 @@
 | [Eloquent JavaScript](https://eloquentjavascript.net/)              | Free online JavaScript book                         |
 | [You Don't Know JS Yet](https://github.com/getify/You-Dont-Know-JS) | Open-source JavaScript book series                  |
 | [The Missing Semester](https://missing.csail.mit.edu/)              | Developer tools and command-line skills             |
+| [资料星球 — AI 与编程](https://resources.packscena.com/categories/ai/) | Chinese-language directory of learning materials; browsing and access are currently free, while a cloud-drive account may be needed. |
 
 <a id="community-careers"></a>
 
