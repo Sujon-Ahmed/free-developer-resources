@@ -76,6 +76,7 @@
 | [CodeSandbox](https://codesandbox.io/)    | Online development environments             |
 | [StackBlitz](https://stackblitz.com/)     | Browser-based development environments      |
 | [BestJSON](https://bestjson.com/) | Free browser-local JSON formatting, validation, repair previews, and structural comparison without an account. |
+| [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Free browser-local inspection of saved AI API errors, distinguishing authentication, quota, rate-limit and SSE failures without an account or API call. |
 
 <a id="backend-apis"></a>
 
