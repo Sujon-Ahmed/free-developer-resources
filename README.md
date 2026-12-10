@@ -97,6 +97,7 @@
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com/)  | Fake REST API for prototyping            |
 | [httpbin](https://httpbin.org/)                           | Inspect HTTP requests and responses      |
 | [Public APIs](https://github.com/public-apis/public-apis) | Community-maintained list of public APIs |
+| [AllRatesToday](https://allratestoday.com/open-api/)      | Exchange rate API; ECB reference rates without a key, free tier with a key |
 
 <a id="databases-storage"></a>
 
