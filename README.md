@@ -151,6 +151,7 @@
 | [CSS Gradient](https://cssgradient.io/)   | CSS gradient generator                    |
 | [PixelArtHive](https://pixelarthive.com/) | Free browser-local image-to-pixel-art conversion and pixel art upscaling |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Free native design app that opens and saves .fig files, with a local MCP server for coding agents |
+| [Kite (kite.new)](https://kite.new) | Design canvas where AI agents draw editable layers through a hosted MCP server, in the file the team edits; free tier |
 
 <a id="ui-frameworks-components"></a>
 
