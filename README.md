@@ -98,6 +98,7 @@
 | [httpbin](https://httpbin.org/)                           | Inspect HTTP requests and responses      |
 | [Public APIs](https://github.com/public-apis/public-apis) | Community-maintained list of public APIs |
 | [AllRatesToday](https://allratestoday.com/open-api/)      | Exchange rate API; ECB reference rates without a key, free tier with a key |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Free, zero-auth OpenAPI 3.1 health API, Remote MCP server, 5 `SKILL.md` skills, 16 WHO Asia-Pacific calculators, and 15-language directory (CC BY 4.0) |
 
 <a id="databases-storage"></a>
 
