@@ -134,6 +134,8 @@
 | [ESLint](https://eslint.org/)                                                                              | JavaScript/TypeScript linting         |
 | [Prettier](https://prettier.io/)                                                                           | Consistent code formatting            |
 | [SonarQube Community Build](https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/) | Self-hosted code analysis             |
+| [Mock Service Worker](https://mswjs.io/) | Open-source API mocking library for browser and Node.js development and testing. |
+| [Testcontainers](https://testcontainers.com/) | Open-source libraries for running real services in disposable containers during integration tests. |
 | [Responsively App](https://responsively.app/) | Free, open-source browser for testing responsive layouts across multiple device previews, mirroring interactions, inspecting elements, and capturing screenshots. |
 
 <a id="design-inspiration"></a>
@@ -172,6 +174,7 @@
 | [Vue](https://vuejs.org/)                               | Progressive UI framework          |
 | [Svelte](https://svelte.dev/)                           | UI framework/compiler             |
 | [Next.js](https://nextjs.org/docs)                      | React framework                   |
+| [Storybook](https://storybook.js.org/) | Open-source workshop for building, testing, and documenting UI components in isolation. |
 
 <a id="assets-icons-fonts"></a>
 
@@ -307,6 +310,7 @@
 | [JavaScript.info](https://javascript.info/)                                    | Modern JavaScript explanations           |
 | [Docker Getting Started](https://docs.docker.com/get-started/)                 | Containers from beginner to intermediate |
 | [agent-qa testing workflow](https://vostride.com/docs/agent-qa/guides/coding-agent-workflow) | Free guide to running app tests with a coding agent, reviewing evidence, diagnosing failures and rerunning checks; runtime model and service costs vary. |
+| [Docusaurus](https://docusaurus.io/) | Open-source static-site generator for creating and maintaining documentation websites. |
 
 <a id="roadmaps-practice"></a>
 
