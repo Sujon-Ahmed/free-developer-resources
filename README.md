@@ -77,6 +77,7 @@
 | [StackBlitz](https://stackblitz.com/)     | Browser-based development environments      |
 | [BestJSON](https://bestjson.com/) | Free browser-local JSON formatting, validation, repair previews, and structural comparison without an account. |
 | [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Free browser-local inspection of saved AI API errors, distinguishing authentication, quota, rate-limit and SSE failures without an account or API call. |
+| [DevToys](https://devtoys.app/) | Free, open-source, cross-platform desktop toolkit for JSON/YAML conversion, encoding, formatting, regex testing, hashing, and other everyday developer tasks. |
 
 <a id="backend-apis"></a>
 
@@ -133,6 +134,7 @@
 | [ESLint](https://eslint.org/)                                                                              | JavaScript/TypeScript linting         |
 | [Prettier](https://prettier.io/)                                                                           | Consistent code formatting            |
 | [SonarQube Community Build](https://www.sonarsource.com/open-source-editions/sonarqube-community-edition/) | Self-hosted code analysis             |
+| [Responsively App](https://responsively.app/) | Free, open-source browser for testing responsive layouts across multiple device previews, mirroring interactions, inspecting elements, and capturing screenshots. |
 
 <a id="design-inspiration"></a>
 
