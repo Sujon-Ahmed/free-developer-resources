@@ -92,6 +92,7 @@
 | [NestJS](https://docs.nestjs.com/)                        | Structured Node.js backend framework     |
 | [ASP.NET Core](https://learn.microsoft.com/aspnet/core/)  | Modern .NET web applications and APIs    |
 | [Spring Boot](https://spring.io/projects/spring-boot)     | Java backend applications                |
+| [FairValid](https://fairvalid.com/help/api) | Hosted email verification API; account, limited monthly free credits and paid usage apply |
 | [OpenAPI](https://www.openapis.org/)                      | API description specification            |
 | [Swagger Editor](https://editor.swagger.io/)              | Edit and validate API specifications     |
 | [JSONPlaceholder](https://jsonplaceholder.typicode.com/)  | Fake REST API for prototyping            |
