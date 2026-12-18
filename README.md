@@ -200,6 +200,7 @@
 | :----------------------------------------------------------------------- | :------------------------------------- |
 | [W3C WAI](https://www.w3.org/WAI/)                                       | Accessibility tutorials and standards  |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | Text contrast testing                  |
+| [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) | Free browser-local HTML5 WebVTT (.vtt) and SubRip (.srt) subtitle readability (CPS/CPL) and 9:16 safe-zone validator without an account; separate AI video workspace has paid features. |
 | [axe-core](https://github.com/dequelabs/axe-core)                        | Automated accessibility testing engine |
 | [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/)     | Web quality audits                     |
 | [Can I Use](https://caniuse.com/)                                        | Browser feature compatibility          |
