@@ -165,6 +165,7 @@
 | [Bootstrap](https://getbootstrap.com/)                  | UI components and layout system   |
 | [Bulma](https://bulma.io/)                              | CSS framework                     |
 | [shadcn/ui](https://ui.shadcn.com/)                     | Reusable component source code    |
+| [Gelatin UI](https://gelatinui.com/) | React components and blocks installed with shadcn, with a free tier and additional paid items. |
 | [Radix Primitives](https://www.radix-ui.com/primitives) | Accessible unstyled UI components |
 | [Headless UI](https://headlessui.com/)                  | Accessible unstyled components    |
 | [Material UI](https://mui.com/material-ui/)             | React UI components               |
