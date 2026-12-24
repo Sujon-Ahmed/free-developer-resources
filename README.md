@@ -79,6 +79,7 @@
 | [HeavyToolz](https://heavytoolz.com) | Free online utilities for developers, including JSON formatting, Base64 encoding/decoding and JWT decoding, with no sign-up. |
 | [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) | Free browser-local inspection of saved AI API errors, distinguishing authentication, quota, rate-limit and SSE failures without an account or API call. |
 | [DevToys](https://devtoys.app/) | Free, open-source, cross-platform desktop toolkit for JSON/YAML conversion, encoding, formatting, regex testing, hashing, and other everyday developer tasks. |
+| [Buidl Now!](https://buidl.pzza.works) | Free, open-source collection of 109 browser-based developer tools for converting, encoding, formatting and generating data, including Ethereum utilities, with no sign-up. |
 
 <a id="backend-apis"></a>
 
