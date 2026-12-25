@@ -214,6 +214,7 @@
 | [Can I Use](https://caniuse.com/)                                        | Browser feature compatibility          |
 | [W3C Markup Validator](https://validator.w3.org/)                        | HTML validation                        |
 | [PageSpeed Insights](https://pagespeed.web.dev/)                         | Real-world and lab web performance     |
+| [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | Free no-login robots.txt and llms.txt audit across 22 AI crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) |
 
 <a id="hosting-deployment"></a>
 
