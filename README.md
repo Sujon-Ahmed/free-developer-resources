@@ -209,6 +209,7 @@
 | :----------------------------------------------------------------------- | :------------------------------------- |
 | [W3C WAI](https://www.w3.org/WAI/)                                       | Accessibility tutorials and standards  |
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | Text contrast testing                  |
+| [Prism](https://thamaraiselvans2005.github.io/prism/)                    | Test translated labels at 200% size    |
 | [axe-core](https://github.com/dequelabs/axe-core)                        | Automated accessibility testing engine |
 | [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/)     | Web quality audits                     |
 | [Can I Use](https://caniuse.com/)                                        | Browser feature compatibility          |
