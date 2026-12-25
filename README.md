@@ -275,6 +275,7 @@
 | [OpenTelemetry](https://opentelemetry.io/)  | Vendor-neutral instrumentation      |
 | [Jaeger](https://www.jaegertracing.io/)     | Distributed tracing                 |
 | [Sentry](https://sentry.io/)                | Error monitoring; limited free tier |
+| [12happy](https://www.12hpy.com/)           | Uptime monitoring; free tier        |
 | [WebPageTest](https://www.webpagetest.org/) | Website speed analysis              |
 | [k6](https://grafana.com/oss/k6/)           | Open-source load testing            |
 
