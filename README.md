@@ -58,6 +58,7 @@
 | [Model Context Protocol](https://modelcontextprotocol.io/) | Connect AI applications to external tools | Open standard                 |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/)  | YouTube transcripts for LLM workflows     | Free daily use / paid credits |
 | [Free LLM API Hub](https://freellmapihub.com/)             | Free-tier and trial-credit LLM APIs       | Free; open dataset (MIT)      |
+| [Shuka Planet](https://shukaplanet.com/) | AI subscription price comparison with per-quote source/date; free public JSON price API, no key | Free; operator also sells subscriptions (disclosed) |
 
 <a id="developer-productivity"></a>
 
