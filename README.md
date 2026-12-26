@@ -199,7 +199,8 @@
 | [Google Fonts](https://fonts.google.com/)          | Open-source fonts; verify per-font license |
 | [Font Awesome](https://fontawesome.com/)           | Free and paid icon sets                    |
 | [Squoosh](https://squoosh.app/)                    | Browser-based image compression            |
-| [SVGOMG](https://jakearchibald.github.io/svgomg/)  | SVG optimization                           |
+| [SVGOMG](https://jakearchibald.github.io/svgomg/)  | SVG optimization |
+| [File For Freelance](https://freedl.pages.dev/) | Free downloads of design elements, templates, source code and freeware; most items free, some premium, check item licenses |
 
 <a id="accessibility-quality"></a>
 
