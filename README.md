@@ -292,6 +292,7 @@
 | [Renovate](https://docs.renovatebot.com/)         | Automated dependency updates         |
 | [pre-commit](https://pre-commit.com/)             | Local checks and formatting hooks    |
 | [Act](https://github.com/nektos/act)              | Run many GitHub Actions jobs locally |
+| [Zipline](https://zipline.fast/)                  | Hosted Linux runners for GitHub Actions; free tier of 12,000 vCPU-minutes a month, paid above it |
 
 <a id="mobile-development"></a>
 
