@@ -200,6 +200,7 @@
 | [Google Fonts](https://fonts.google.com/)          | Open-source fonts; verify per-font license |
 | [Font Awesome](https://fontawesome.com/)           | Free and paid icon sets                    |
 | [Squoosh](https://squoosh.app/)                    | Browser-based image compression            |
+| [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/) | Free browser tool for converting iPhone HEIC files to JPEG web assets, with adjustable quality and ZIP export. |
 | [Bunny Sign Signature Generator](https://sign.bunnypdf.com/signature-generator/) | Free tool for drawing signatures and exporting transparent PNGs for web layouts. |
 | [SVGOMG](https://jakearchibald.github.io/svgomg/)  | SVG optimization |
 | [File For Freelance](https://freedl.pages.dev/) | Free downloads of design elements, templates, source code and freeware; most items free, some premium, check item licenses |
