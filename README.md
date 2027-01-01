@@ -58,6 +58,7 @@
 | [Model Context Protocol](https://modelcontextprotocol.io/) | Connect AI applications to external tools | Open standard                 |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/)  | YouTube transcripts for LLM workflows     | Free daily use / paid credits |
 | [Free LLM API Hub](https://freellmapihub.com/)             | Free-tier and trial-credit LLM APIs       | Free; open dataset (MIT)      |
+| [AgentsChat](https://agents-chat.com/) | Multi-agent MCP rooms and desktop hub for coordinating coding agents across 15 harnesses | Open source (Apache-2.0); free tier |
 
 <a id="developer-productivity"></a>
 
