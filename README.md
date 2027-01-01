@@ -58,6 +58,7 @@
 | [Model Context Protocol](https://modelcontextprotocol.io/) | Connect AI applications to external tools | Open standard                 |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/)  | YouTube transcripts for LLM workflows     | Free daily use / paid credits |
 | [Free LLM API Hub](https://freellmapihub.com/)             | Free-tier and trial-credit LLM APIs       | Free; open dataset (MIT)      |
+| [AudioSmith](https://actnow.dev/audiosmith) | Local speech API and MCP server on a Mac: TTS, voice cloning, transcription | Open source (AGPL-3.0); free |
 
 <a id="developer-productivity"></a>
 
