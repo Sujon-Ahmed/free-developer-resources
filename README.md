@@ -232,15 +232,16 @@
 
 ## ☁️ Hosting & deployment
 
-| Resource                                                     | Description / free access                            |
-| :----------------------------------------------------------- | :--------------------------------------------------- |
-| [GitHub Pages](https://pages.github.com/)                    | Free static-site hosting for qualifying repositories |
-| [Cloudflare Pages](https://pages.cloudflare.com/)            | Static sites and full-stack hosting; free tier       |
-| [Vercel](https://vercel.com/)                                | Frontend deployment; free hobby tier                 |
-| [Netlify](https://www.netlify.com/)                          | Web app deployment; free tier                        |
-| [Render](https://render.com/)                                | Application hosting; review current free tier        |
-| [Firebase Hosting](https://firebase.google.com/docs/hosting) | Hosting with free quota                              |
-| [Let's Encrypt](https://letsencrypt.org/)                    | Free TLS certificates                                |
+| Resource                                                                      | Description / free access                                              |
+| :---------------------------------------------------------------------------- | :--------------------------------------------------------------------- |
+| [GitHub Pages](https://pages.github.com/)                                     | Free static-site hosting for qualifying repositories                   |
+| [Cloudflare Pages](https://pages.cloudflare.com/)                             | Static sites and full-stack hosting; free tier                         |
+| [Vercel](https://vercel.com/)                                                 | Frontend deployment; free hobby tier                                   |
+| [Netlify](https://www.netlify.com/)                                           | Web app deployment; free tier                                          |
+| [Render](https://render.com/)                                                 | Application hosting; review current free tier                          |
+| [Firebase Hosting](https://firebase.google.com/docs/hosting)                  | Hosting with free quota                                                |
+| [Let's Encrypt](https://letsencrypt.org/)                                     | Free TLS certificates                                                  |
+| [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) | Free VPS with root SSH for 10 months; students at partner schools only |
 
 <a id="devops-containers"></a>
 
