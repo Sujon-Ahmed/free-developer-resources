@@ -57,6 +57,7 @@
 | [LangGraph](https://langchain-ai.github.io/langgraph/)     | Agent workflows and orchestration         | Open source                   |
 | [Model Context Protocol](https://modelcontextprotocol.io/) | Connect AI applications to external tools | Open standard                 |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com/)  | YouTube transcripts for LLM workflows     | Free daily use / paid credits |
+| [TranscriptFeed Quota Calculator & RAG Chunker](https://transcriptfeed.com/tools/quota-calculator) | Estimate YouTube API quota and split SRT or WebVTT into timestamped chunks in the browser | Free tool / paid API |
 | [Free LLM API Hub](https://freellmapihub.com/)             | Free-tier and trial-credit LLM APIs       | Free; open dataset (MIT)      |
 | [A7s Builder](https://github.com/A7s-AI/a7s-builder) | MIT-licensed full-stack AI product generator and SaaS starter for coding agents (TanStack Start, Cloudflare Workers/D1/R2, 8 locales) | Open source (MIT); cloud, AI & payment costs vary |
 | [Shuka Planet](https://shukaplanet.com/) | AI subscription price comparison with per-quote source/date; free public JSON price API, no key | Free; operator also sells subscriptions (disclosed) |
