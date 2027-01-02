@@ -86,6 +86,7 @@
 | [DevToys](https://devtoys.app/) | Free, open-source, cross-platform desktop toolkit for JSON/YAML conversion, encoding, formatting, regex testing, hashing, and other everyday developer tasks. |
 | [XXF Tools](https://xxf.app/) | Free browser tools for comparing JSON responses, generating TypeScript interfaces and converting Java properties to YAML without registration. |
 | [Buidl Now!](https://buidl.pzza.works) | Free, open-source collection of 109 browser-based developer tools for converting, encoding, formatting and generating data, including Ethereum utilities, with no sign-up. |
+| [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) | Free, open-source VPN and free proxy toolkit with a Python CLI and local gateway for testing authorized services; public servers are run by third parties. |
 
 <a id="backend-apis"></a>
 
