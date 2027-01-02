@@ -328,6 +328,7 @@
 | [Docker Getting Started](https://docs.docker.com/get-started/)                 | Containers from beginner to intermediate |
 | [agent-qa testing workflow](https://vostride.com/docs/agent-qa/guides/coding-agent-workflow) | Free guide to running app tests with a coding agent, reviewing evidence, diagnosing failures and rerunning checks; runtime model and service costs vary. |
 | [Docusaurus](https://docusaurus.io/) | Open-source static-site generator for creating and maintaining documentation websites. |
+| [Exa vs Tavily vs Brave Search](https://agentparts.dev/guides/exa-vs-tavily-vs-brave-search/) | Free guide to estimating the cost of getting search results and reading the pages they link to, with separate prices for each provider’s API calls. |
 
 <a id="roadmaps-practice"></a>
 
