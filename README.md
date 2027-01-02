@@ -62,6 +62,7 @@
 | [A7s Builder](https://github.com/A7s-AI/a7s-builder) | MIT-licensed full-stack AI product generator and SaaS starter for coding agents (TanStack Start, Cloudflare Workers/D1/R2, 8 locales) | Open source (MIT); cloud, AI & payment costs vary |
 | [Shuka Planet](https://shukaplanet.com/) | AI subscription price comparison with per-quote source/date; free public JSON price API, no key | Free; operator also sells subscriptions (disclosed) |
 | [AgentsChat](https://agents-chat.com/) | Multi-agent MCP rooms and desktop hub for coordinating coding agents across 15 harnesses | Open source (Apache-2.0); free tier |
+| [AudioSmith](https://actnow.dev/audiosmith) | Local speech API and MCP server on a Mac: TTS, voice cloning, transcription | Open source (AGPL-3.0); free |
 
 <a id="developer-productivity"></a>
 
